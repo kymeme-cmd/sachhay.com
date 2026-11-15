@@ -51,7 +51,7 @@ trackRoutes.post("/", async (c) => {
   const cf = c.req.raw.cf as { country?: string } | undefined;
   const device = detectDevice(ua, Number(body.touch) || 0);
   const record = {
-    id: c.env.TRACK_GROUP ?? "nhóm 13", // tên nhóm: nhận biết dữ liệu của nhóm trên stream dùng chung
+    id: c.env.TRACK_GROUP ?? "cdsnhom13", // tên nhóm: nhận biết dữ liệu của nhóm trên stream dùng chung
     country: cf?.country ?? "XX", // Cloudflare tự xác định quốc gia theo IP
     device, // android / iphone / ipad / windows / macos / linux / chromeos / other
     time: Date.now(), // giờ server (ms), không tin giờ máy khách

@@ -27,7 +27,7 @@ describe("POST /track", () => {
       return new Response('{"success":true}', { status: 200 });
     }));
 
-    const env = { STREAM_URL: "https://stream.test", TRACK_GROUP: "nhóm 13", JWT_SECRET: "s" };
+    const env = { STREAM_URL: "https://stream.test", TRACK_GROUP: "cdsnhom13", JWT_SECRET: "s" };
     const res = await trackRoutes.request(
       "/",
       {
@@ -43,7 +43,7 @@ describe("POST /track", () => {
     expect(sent).toHaveLength(1);
     const record = sent[0] as Record<string, any>;
     console.log("Bản ghi gửi lên stream:", JSON.stringify(record, null, 2));
-    expect(record.id).toBe("nhóm 13");
+    expect(record.id).toBe("cdsnhom13");
     expect(record.device).toBe("iphone");
     expect(record.meta.device_type).toBe("mobile");
     expect(typeof record.time).toBe("number");
