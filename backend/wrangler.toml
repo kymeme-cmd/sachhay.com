@@ -105,10 +105,10 @@ binding = "AI"
 binding = "VECTORIZE"
 index_name = "sachhay-index"
 
-# R2 (ảnh bìa): bật R2 trên dashboard, tạo bucket rồi bỏ comment khối dưới
-# [[env.production.r2_buckets]]
-# binding = "R2"
-# bucket_name = "ecommerce-assets"
+# R2 (ảnh bìa admin tải lên): bucket tạo bằng `npx wrangler r2 bucket create ecommerce-assets`
+[[env.production.r2_buckets]]
+binding = "R2"
+bucket_name = "ecommerce-assets"
 
 # ============================================================
 # Cron Triggers (for maintenance tasks)
