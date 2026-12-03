@@ -1,0 +1,40 @@
+Đây là một stream enpoint của Basin catalog để lưu trữ phục vụ cho bài toán sau:
+Tôi cần thông kê trong 24h giờ qua website của tôi có bao nhiêu lượt truy cập, từ những quốc gia nào, dùng thiết bị gì
+chú ý: dữ liệu ghi nhận sẽ được gửi lên Basin catalog 
+Stream Enpoint:
+https://f8fb6f6f730b404fb2f273fd789d04df.ingest.cloudflare.com
+{
+"fields": [
+{
+"name": "cdsnhom13",
+"type": "string",
+"required": false
+},
+{
+"name": "country",
+"type": "string",
+"required": false
+},
+{
+"name": "device",
+"type": "string",
+"required": false
+},
+{
+"name": "time",
+"type": "timestamp",
+"required": false,
+"unit": "millisecond"
+},
+{
+"name": "ip",
+"type": "string",
+"required": false
+},
+{
+"name": "meta",
+"type": "json",
+"required": false
+}
+]
+}
